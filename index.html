@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PG Rental | Home</title>
+  <link rel="stylesheet" href="home.css" />
+
+</head>
+
+<body>
+  <header>
+    <h1>PG Rental</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about2.html">about Us</a>
+      <a href="login4.html" id="forgotPassword">login</a>
+      <a href="Book.html" class="btn">Book Now</a>
+      <a href="contact us.html">contact</a>
+      <a href="listing.html">listing</a>
+    </nav>
+  </header>
+  <div class="form-popup" id="registrationForm">
+    <form class="form-container" onsubmit="submitForm(event)">
+      <h2>Book Your PG</h2>
+  
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required>
+  
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+  
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" required>
+  
+      <label for="city">City</label>
+      <input type="text" id="city" required>
+  
+      <label for="room">Room Type</label>
+      <select id="room">
+        <option value="single">Single</option>
+        <option value="double">Double</option>
+        <option value="shared">Shared</option>
+      </select>
+  
+      <button type="submit" class="btn">Submit</button>
+      <button type="button" class="btn cancel" onclick="closeForm()">Cancel</button>
+    </form>
+  </div> 
+  
+  <section class="hero">
+    <h2>Find Your Perfect PG Accommodation</h2>
+    <p>Search by city  location</p>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Enter city">
+      <button onclick="searchPG()">Search</button>
+
+    </div>
+  </section>
+
+
+  <section class="listings" id="listingSection">
+    
+    <div class="card">
+      <img src=bed.png />
+      <div class="card-content">
+        <h3>Boys PG in Bangalore</h3>
+        <p>Near Electronic City. ₹6000/month</p>
+      </div>
+    </div>
+
+
+    <div class="card">
+      <img src="room.png">
+      <div class="card-content">
+        <h3>Boys pg in pune</h3>
+        <p>near me engg clg.₹7300/month </p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src=pg.room.png>
+      <div class="card-content">
+        <h3>Boys PG in Delhi</h3>
+        <p>Near Connaught Place. ₹6500/month</p>
+      </div>
+    </div> 
+  
+
+    <div class="card">
+      <img src="Room1.png">
+      <div class="card-content">
+        <h3>Boys pg in kolkata</h3>
+        <p>near me shoping mall. ₹8300/month </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="room.png">
+      <div class="card-content">
+        <h3>Boys PG in Mumbai</h3>
+        <p>Near gym class. ₹8700/month</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="pg.room4.png">
+      <div class="card-content">
+        <h3>Girls PG in chennai</h3>
+        <p>Near gym class. ₹7300/month</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img5 copy.png">
+      <div class="card-content">
+        <h3>Girls PG in hydrabad</h3>
+        <p>Near gym class. ₹6300/month</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img6.png">
+      <div class="card-content">
+        <h3>Girls PG in lucknow </h3>
+        <p>Near gym class. ₹8200/month</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="pg.room.png">
+      <div class="card-content">
+        <h3>Girls PG in sangavi</h3>
+        <p>Near gym class. ₹9000/month</p>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <img src="img5 copy.png">
+      <div class="card-content">
+        <h3>Girls PG in nigdi</h3>
+        <p>Near gym class. ₹7800/month</p>
+      </div>
+    </div>
+
+     
+    <div class="card">
+      <img src="pg.room.png">
+      <div class="card-content">
+        <h3>Girls PG in panvel</h3>
+        <p>Near gym class. ₹9300/month</p>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <img src="room.png">
+      <div class="card-content">
+        <h3>Boys PG in Mumbai</h3>
+        <p>Near gym class. ₹8700/month</p>
+      </div>
+    </div>
+    
+
+
+    <p><a href="login.html"></a></p>
+  </section>
+  
+
+  <!-- <header class="header">
+    <h1>About PG Rental</h1>
+    <p>Your trusted platform for PG & rental stays</p>
+  </header> -->
+
+  <main class="about-section">
+
+    <section class="card">
+      <h2>About PG Rental</h2>
+      <p>
+        Book My PG is a tech-based platform to find and book PGs, Serviced Apartments, Shared Flats, and Rooms. Users can filter listings by location, landmarks, price, room type, amenities, gender, and food options. Now available in Chennai, Coimbatore, and Bangalore — expanding soon to more cities!
+      </p>
+      <p>
+        Feature	Description
+Room Types	Single, Double, Triple Sharing
+Furnishing	Fully or Semi-Furnished (Bed, Wardrobe, Fan, etc.)
+Meals	Breakfast, Lunch, Dinner (varies by PG)
+Rent Range	₹3,000  ₹15,000+ (Based on location and amenities)
+Gender-Specific	Male PG, Female PG, Unisex PG
+Stay Duration	Monthly, Quarterly, Long-Term
+Rules	Timings, Visitors, Smoking/Alcohol policies
+Security	CCTV, Security Guard, Biometric Entry
+Internet	Wi-Fi included in most PGs
+Additional Services	Laundry, Housekeeping, Power Backup
+      </p>
+    </section>
+
+    <section class="card">
+      <h3>Our Mission</h3>
+      <img src="bed.png" alt="Mission" class="card-img">
+      <p>
+        A Paying Guest (PG) accommodation is a type of rental housing where a tenant pays to stay in someone else's home or a managed facility. It’s ideal for students, working professionals, and people new to a city who need affordable, furnished, and serviced <ul>
+          <li> Verified PG Listings with real photos and detailed descriptions</li>
+          <li> Easy Search by location, city, college, or office area</li>
+          <li> Advanced Filters – by gender, rent range, room type, and amenities</li>
+          <li> Direct Chat or Call with PG Owners or Managers</li>
+          <li> 24/7 Customer Support & Rental Guidance</li>
+          <li> Easy Online Booking or Visit Scheduling</li>
+          <li> Secure Platform – your data and payments are safe</li>
+          <li> Mobile-Friendly Interface for on-the-go search</li>
+          <li> Special PGs for Students & Working Professionals</li>
+          <li> User Reviews and Ratings for better decision-making</li>
+        </ul>living spaces.
+
+
+      </p>
+    </section>
+
+    <section class="card">
+      
+
+  
+      <section class="card">
+        <h3>Why Choose PG Rental?</h3>
+        <ul>
+          <li><strong>Verified Listings:</strong> Every PG is verified to ensure safety and authenticity.</li>
+          <li><strong>User-Friendly Search:</strong> Find PGs using smart filters like location, budget, food, and gender preference.</li>
+          <li><strong>Real Photos & Reviews:</strong> View actual room photos and honest reviews before booking.</li>
+          <li><strong>No Brokerage:</strong> Book directly with the PG owner save money on broker fees.</li>
+          <li><strong>24/7 Support:</strong> Get dedicated support from our team whenever you need help.</li>
+          <li><strong>Trusted by Thousands:</strong> Rated highly by students and professionals across cities.</li>
+          <li><strong>Secure & Easy Booking:</strong> Book online securely with just a few clicks.</li>
+        </ul>
+      </section>
+    
+
+    <section class="card">
+      <h3>What We Do</h3>
+      <img src="Room1.png" alt="What We Do" class="card-img">
+      <p>
+        We bring together verified PG listings from homeowners and ensure mutual safety for both guests and hosts. Search by locality, price, and other filters to find your perfect stay.
+      </p>
+    </section>
+
+  </main>
+  What are we aiming at?
+Our aim and motto are simple and singular. To provide the guests with a PG that feels like home best fitting their needs and the homeowners a guest who fits right in. To attain this we work with homeowners and guests to give everyone involved the best possible experience.
+
+Our method of arriving at this involves detailed verification of all parties, a good database of homes and guests and being updated in real-time ensuring there is no problem for either party to find the right person/ home sitting where they are from their systems.
+
+So come together home makers/ owners and guests to find what you seek. We hope we will be able to give you what you seek with us. We hope to make the PG community a secure one where all people get the best out of the system.
+
+<section class="amenities-section">
+  <h2>Amenities</h2>
+  <input type="text" id="amenitySearch" placeholder="Search amenities..." onkeyup="filterAmenities()" />
+  <div class="amenities-grid" id="amenitiesList">
+    <div class="amenity-card">🛏️ Bed</div>
+    <div class="amenity-card">📶 Wi-Fi</div>
+    <div class="amenity-card">❄️ Air Conditioner</div>
+    <div class="amenity-card">🚿 Hot Water</div>
+    <div class="amenity-card">🧺 Laundry</div>
+    <div class="amenity-card">🍽️ Mess</div>
+    <div class="amenity-card">🧹 Room Cleaning</div>
+    <div class="amenity-card">🚗 Parking</div>
+    <div class="amenity-card">📺 TV</div>
+    <div class="amenity-card">🔒 Security</div>
+  </div>
+</section>
+  
+
+
+  <footer class="book-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <h3>Book My PG</h3>
+        <p>Book My PG is India's Largest growing "PG Rental Network" attempting to provide better Paying Guest Accommodation Via our technology platform. We help find the best PG rental across Major Indian Cities..</p>
+      </div>
+  
+      <div class="footer-middle">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home1.html">Home</a></li>
+          <li><a href="listing.html">Listings</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact us.html"></a></li>
+          <li><a href="contact us.html">Terms & Condition</a></li>
+          <li><a href="contact us.html">Privacy Policy </a></li>
+          <li><a href="contact us.html">Contact</a></li>
+          <li><a href="contact us.html">Serviced Apartment</a></li>
+          <li><a href="contact us.html">Blog</a></li>
+          <!-- <li><a href="contact us.html">Serviced Apartment</a></li>
+          <li><a href="contact us.html">list your property</a></li>
+          <li><a href="contact us.html">Guest Policy</a></li></a></li> -->
+        </ul>
+      </div>
+  
+        
+      <div class="footer-middle">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home1.html">Guest Polic</a></li>
+          <li><a href="listing.html">FAQ</a></li>
+          <li><a href="about.html">Blog</a></li>
+          <li><a href="contact us.html"></a></li>
+          <li><a href="contact us.html">Terms & Condition</a></li>
+          <li><a href="contact us.html">Privacy Policy </a></li>
+          <li><a href="contact us.html">Contact</a></li>
+          <li><a href="contact us.html">Partner Us</a></li>
+          <li><a href="contact us.html">Serviced Apartment</a></li>
+           <li><a href="contact us.html">Serviced Apartment</a></li>
+          <li><a href="contact us.html">list your property</a></li>
+          <li><a href="contact us.html">Guest Policy</a></li></a></li> 
+        </ul>
+      </div>
+      <div class="footer-right">
+        <h4>Contact Info</h4>
+        <p>Email: aniketraykar@gmail.com</p>
+        <p>Phone: +91 7798492152</p>
+        <p>Location: pune, India</p>
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; 2025 Book My PG. All rights reserved.</p>
+  
+    </body>
+    <script src="home.js"></script>
+    </html>

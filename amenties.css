@@ -1,0 +1,45 @@
+.amenities-section {
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+  }
+  
+  .amenities-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  #amenitySearch {
+    padding: 10px 15px;
+    font-size: 16px;
+    width: 60%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 30px;
+  }
+  
+  .amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+  }
+  
+  .amenity-card {
+    padding: 15px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 18px;
+    color: #444;
+    transition: 0.3s ease;
+    cursor: default;
+  }
+  
+  .amenity-card:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.03);
+  }
+  

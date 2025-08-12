@@ -1,0 +1,1274 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #c0cfd3;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:rgb(247, 226, 226);
+  padding: 20px 40px;
+  
+}
+header a{
+  color: black;
+
+}
+header h1 {
+  font-size: 28px;
+  justify-content: center;
+  display: flex;
+}
+
+  nav a {
+   margin-left: 20px;  
+  color: rgb(27, 1, 1);
+  text-decoration: none;
+  font-weight: 100%;
+} 
+
+
+.hero {
+  padding: 60px 40px;
+  text-align: center;
+  background: pink;
+  color: rgb(21, 12, 12);
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+.book-now-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.form-popup {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  right: 20px;
+  z-index: 10;
+  background-color: white;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: 300px;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-container input,
+.form-container select {
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-container .btn {
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-container .cancel {
+  background-color: #dc3545;
+}
+
+
+.search-bar {
+  margin-top: 30px;
+}
+
+.search-bar input {
+  padding: 10px;
+  width: 300px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
+
+.search-bar button {
+  padding: 10px 16px;
+  background-color: white;
+  color: #4e54c8;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+/* 1. Listings Section (Grid Layout) */
+.listings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background-color: #f5f5f5;
+}
+
+/* 2. Card Style */
+.card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+/* 3. Card Image Style */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+/* 4. Card Content Style */
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #333;
+  text-transform: capitalize;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+ .listings { 
+   padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  
+ }  
+
+  .card {
+  background-color: white;
+  border-radius:10px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  gap: 3px;;
+}   
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;  
+   height: 160px; 
+   object-fit: cover; 
+}
+
+ .card-content {
+  padding: 16px;
+  gap: 20px;
+} 
+
+.card-content h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #555;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #352b2f;
+  color: white;
+  margin-top: 40px;
+}
+ 
+.about-intro{
+  width: 100%;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+nav a {
+  margin-left: 20px;
+  color: rgba(11, 9, 9, 0.658);
+  text-decoration: none;
+  font-weight: 500;
+} 
+
+.hero {
+  padding: 60px 40px;
+  text-align: center;
+  background-color: lightcyan;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.search-bar {
+  margin-top: 30px;
+}
+
+.search-bar input {
+   padding: 10px;
+  width: 300px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px; 
+}
+
+.search-bar button {
+   padding: 10px 16px;
+  background-color: white;
+   color: #4e54c8; 
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+   margin-left: 10px;  
+}
+
+.listings {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+  gap: 20px;
+}
+
+
+/* .card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 16px;
+}
+
+.card-content h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #555;
+} */
+
+ footer {
+  text-align: center;
+  padding: 100px;
+  background-color:rgb(12, 13, 1);
+  color: white;
+  margin-top: 20x;
+   display: flex; 
+  justify-content: left;
+  margin-right: 25px;
+   justify-content: space-evenly; 
+}   
+
+header h1 {
+  font-size: 28px;
+}
+
+nav a {
+  margin-left: 20px;
+  color: rgb(35, 25, 25);
+  text-decoration: none;
+  font-weight: 500;
+  
+}
+
+
+
+.hero {
+  padding: 60px 40px;
+  text-align: center;
+  background-color: lightblue;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.search-bar {
+  margin-top: 30px;
+}
+
+.search-bar input {
+  padding: 10px;
+  width: 300px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
+
+.search-bar button {
+  padding: 10px 16px;
+  background-color: white;
+  color: #4e54c8;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.listings {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 16px;
+}
+
+.card-content h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #555;
+}
+.about-section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  font-family: Arial, sans-serif;
+  color:#02070c;
+  margin:80px; 
+}
+.about-section h2 {
+  font-size: 32px;
+  color: #021425;
+  margin-bottom: 20px;
+}
+
+.about-section h3 {
+  font-size: 24px;
+  margin-top: 30px;
+  color: #444;
+}
+
+
+.about-section p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.about-section ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.about-section ul li {
+  list-style-type: disc;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+.amenities-section {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.amenities-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#amenitySearch {
+  padding: 10px 15px;
+  font-size: 16px;
+  width: 60%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.amenity-card {
+  padding: 15px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 18px;
+  color: #444;
+  transition: 0.3s ease;
+  cursor: default;
+}
+
+.amenity-card:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.03);
+}
+
+
+.footer {
+  background-color: #222;
+  color: #eee;
+  padding: 40px 20px 20px;  
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+    flex-wrap: wrap; 
+   justify-content: space-between; 
+   gap: 20px;
+} 
+
+.footer-about,
+.footer-links,
+.footer-contact {
+  flex: 1; 
+   min-width: 250px;  
+}
+
+.footer h3,
+.footer h4 {
+  margin-bottom: 10px;
+  color: #ffcc00;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+   margin-bottom: 8px; 
+}
+
+.footer ul li a {
+  color: #eee;
+  text-decoration: none;
+}
+
+.footer ul li a:hover {
+   text-decoration: underline; 
+}
+
+.footer-bottom {
+  text-align: right;
+   padding-top: 20px; 
+    border-top: 1px solid #444; 
+  margin-top: 20px;
+  font-size: 14px;
+  color:white;
+}
+
+.footer-bottom p{
+  display: flex;
+  flex-direction: row;
+} 
+
+
+/* Base Reset */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', sans-serif;
+background-color: #f9f9f9;
+color: #333;
+line-height: 1.6;
+}
+
+.header {
+background-color: #5e35b1;
+color: white;
+padding: 2rem 1rem;
+text-align: center;
+}
+
+.header h1 {
+font-size: 2.5rem;
+}
+
+.header p {
+font-size: 1.2rem;
+margin-top: 10px;
+}
+
+/* Main Section Styling */
+.about-section {
+max-width: 1200px;
+margin: 2rem auto;
+padding: 0 1rem;
+display: grid;
+gap: 2rem;
+}
+/* /aniket raykar */
+
+/* Container for all listings */
+.listings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+
+/* Card design */
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Image styling */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Content inside the card */
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  font-size: 18px;
+  margin: 0 0 10px;
+  color: #333;
+  text-transform: capitalize;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* Card Style */
+.card {
+background-color: white;
+border-radius: 15px;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+padding: 2rem;
+transition: transform 0.3s ease;
+}
+
+.card:hover {
+transform: translateY(-5px);
+}
+
+.card h2,
+.card h3 {
+color: #5e35b1;
+margin-bottom: 1rem;
+}
+
+.card-img {
+width: 100%;
+max-width: 400px;
+height: auto;
+margin: 1rem 0;
+border-radius: 10px;
+}
+
+.card ul {
+list-style-type: none;
+padding-left: 0;
+}
+
+.card ul li {
+background: #f0ecf9;
+padding: 8px 12px;
+border-radius: 8px;
+margin-bottom: 8px;
+}
+
+/* Footer */
+.footer {
+background-color: #5e35b1;
+color: white;
+text-align: center;
+padding: 1rem;
+margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+.card {
+  padding: 1.5rem;
+}
+
+.header h1 {
+  font-size: 2rem;
+}
+
+.header p {
+  font-size: 1rem;
+}
+}
+.book-footer {
+background-color: #26292c;
+color: white;
+padding: 40px 20px 20px;
+font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+gap: 30px;
+max-width: 1100px;
+margin: auto;
+}
+
+.footer-left,
+.footer-middle,
+.footer-right {
+flex: 1;
+min-width: 220px;
+}
+
+.footer-left h3 {
+font-size: 24px;
+margin-bottom: 10px;
+}
+
+.footer-middle ul {
+list-style: none;
+padding: 0;
+}
+
+.footer-middle li {
+margin-bottom: 10px;
+}
+
+.footer-middle a {
+color: #f0f0f0;
+text-decoration: none;
+transition: color 0.3s;
+}
+
+.footer-middle a:hover {
+color: #90e0ef;
+}
+
+.footer-right p {
+margin: 6px 0;
+}
+
+.footer-bottom {
+text-align: center;
+margin-top: 30px;
+border-top: 1px solid rgba(255, 255, 255, 0.2);
+padding-top: 15px;
+font-size: 14px;
+}
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    padding: 15px 20px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+    font-size: 16px;
+  }
+
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .book-now-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  .search-bar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-bar input {
+    width: 90%;
+    margin-bottom: 10px;
+  }
+
+  .search-bar button {
+    width: 90%;
+  }
+
+  .listings {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  .card-content h3 {
+    font-size: 18px;
+  }
+
+  .card-content p {
+    font-size: 13px;
+  }
+
+  .about-section {
+    margin: 20px;
+    padding: 20px 10px;
+  }
+
+  .about-section h2 {
+    font-size: 24px;
+  }
+
+  .about-section p,
+  .about-section ul li {
+    font-size: 14px;
+  }
+
+  .amenities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-popup {
+    width: 90%;
+    right: 5%;
+    padding: 15px;
+  }
+
+  .form-container input,
+  .form-container select {
+    font-size: 14px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .footer h3,
+  .footer h4 {
+    font-size: 18px;
+  }
+
+  .footer p,
+  .footer li,
+  .footer-bottom {
+    font-size: 13px;
+  }
+}
+/* aniket raykar */
+
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    padding: 15px 20px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+    font-size: 16px;
+  }
+
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .book-now-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  .search-bar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-bar input,
+  .search-bar button {
+    width: 90%;
+    margin-bottom: 10px;
+  }
+
+  .listings {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  .card-content h3 {
+    font-size: 18px;
+  }
+
+  .card-content p {
+    font-size: 13px;
+  }
+
+  .about-section {
+    margin: 20px;
+    padding: 20px 10px;
+  }
+
+  .about-section h2 {
+    font-size: 24px;
+  }
+
+  .about-section p,
+  .about-section ul li {
+    font-size: 14px;
+  }
+
+  .amenities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-popup {
+    width: 90%;
+    right: 5%;
+    padding: 15px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .footer h3,
+  .footer h4 {
+    font-size: 18px;
+  }
+
+  .footer p,
+  .footer li,
+  .footer-bottom {
+    font-size: 13px;
+  }
+}
+
+
+/* ====== Tablets (481px to 768px) ====== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+  nav {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 16px;
+  }
+
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .listings {
+    grid-template-columns: 1fr 1fr;
+    padding: 30px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+/* ====== Small Laptops and Tablets Landscape (769px to 1024px) ====== */
+@media (max-width: 1024px) {
+  .listings {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+
+  .about-section {
+    margin: 40px 20px;
+    padding: 30px 20px;
+  }
+
+  .about-section h2 {
+    font-size: 28px;
+  }
+
+  .footer-container {
+    gap: 40px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card-content h3 {
+    font-size: 20px;
+  }
+
+  .card-content p {
+    font-size: 15px;
+  }
+
+
+
+
+/* ------------------------------------------
+   Base (mobile‑first)
+------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #5e35b1;
+  color: white;
+}
+header h1 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: lightcyan;
+}
+.hero h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+.search-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+.search-bar input,
+.search-bar button {
+  width: 90%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* Listings grid */
+.listings {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+.card img {
+  width: 100%;
+  height: auto;
+}
+.card-content h3 {
+  font-size: 1.1rem;
+}
+.card-content p {
+  font-size: 0.9rem;
+}
+
+/* Form popup */
+.form-popup {
+  width: 90%;
+  right: 5%;
+  padding: 15px;
+}
+
+/* Amenities */
+.amenities-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Footer */
+.footer-container {
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+/* ------------------------------------------
+   Tablet (481px – 768px)
+------------------------------------------- */
+@media (min-width: 481px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  nav {
+    flex-direction: row;
+  }
+  .hero {
+    padding: 50px 30px;
+  }
+  .hero h2 {
+    font-size: 2rem;
+  }
+  .search-bar {
+    flex-direction: row;
+    width: auto;
+  }
+  .search-bar input {
+    width: 300px;
+  }
+  .listings {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 30px;
+  }
+  .card-content h3 {
+    font-size: 1.2rem;
+  }
+  .card-content p {
+    font-size: 1rem;
+  }
+  .amenities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ------------------------------------------
+   Small Laptop (769px – 1024px)
+------------------------------------------- */
+@media (min-width: 769px) {
+  header h1 {
+    font-size: 2rem;
+  }
+  nav a {
+    font-size: 1rem;
+    margin-left: 20px;
+  }
+  .hero {
+    padding: 60px 40px;
+  }
+  .hero h2 {
+    font-size: 2.5rem;
+  }
+  .search-bar input {
+    width: 350px;
+  }
+  .listings {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 40px;
+  }
+  .card-content h3 {
+    font-size: 1.3rem;
+  }
+  .card-content p {
+    font-size: 1.05rem;
+  }
+  .amenities-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ------------------------------------------
+   Desktop (1025px and up)
+------------------------------------------- */
+@media (min-width: 1025px) {
+  header {
+    padding: 20px 40px;
+  }
+  nav a {
+    font-size: 1.1rem;
+  }
+  .hero {
+    background-color: lightblue;
+    padding: 80px 60px;
+  }
+  .hero h2 {
+    font-size: 3rem;
+  }
+  .search-bar input {
+    width: 400px;
+  }
+  .listings {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+  }
+  .card-content h3 {
+    font-size: 1.5rem;
+  }
+  .card-content p {
+    font-size: 1.1rem;
+  }
+  .amenities-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 40px;
+  }
+}
+}
+
+
+
+
+
+
+
+
+

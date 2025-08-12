@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pay Rent - PG Rental</title>
+  <link rel="stylesheet" href="payment.css" />
+</head>
+<body>
+  <div class="payment-container">
+    <h2>Pay Rent - PG Rental</h2>
+
+    <div class="form-group">
+      <label>Name</label>
+      <input type="text" id="name" placeholder="Enter your name" />
+    </div>
+
+    <div class="form-group">
+      <label>Amount (INR)</label>
+      <input type="number" id="amount" placeholder="Enter amount" />
+    </div>
+
+    <h3>Select Payment Method</h3>
+    <div class="payment-options">
+      <label>
+        <input type="radio" name="payment" value="Card" onclick="toggleCardDetails(true)" />
+        <img src="credit card.png" height="90px" alt="Card" clcredit card.pngass="payment-icon" /> Credit/Debit Card
+      </label>
+
+      <label>
+        <input type="radio" name="payment" value="PhonePe" onclick="toggleCardDetails(false)" />
+        <img src="phone pay.png" alt="PhonePe" class="payment-icon" /> PhonePe
+      </label>
+      <!-- Add this below the card details section -->
+
+      <label>
+        <input type="radio" name="payment" value="GooglePay" onclick="toggleCardDetails(false)" />
+        <img src="g pay1 img.png" alt="Google Pay" class="payment-icon" /> Google Pay
+        
+      </label>
+   
+      <label>
+        <input type="radio" name="payment" value="Paytm" onclick="toggleCardDetails(false)" />
+        <img src="payment wallet.png"   alt="Paytm" class="payment-icon" /> Paytm Wallet
+      </label>
+    </div>
+
+    <!-- <div id="phonePeUpiDetails" class="upi-details" style="display: none;">
+      <div class="form-group">
+        <label for="phonePeUpi">Enter your PhonePe UPI ID</label>
+        <input type="text" id="phonePeUpi" placeholder="example@axis" />
+      </div>
+    </div>  -->
+  
+    <div id="phonePeUpiDetails" class="upi-details" style="display: none;">
+      <div class="form-group">
+        <label for="phonePeUpi">Enter your PhonePe UPI ID</label>
+        <input type="text" id="phonePeUpi" placeholder="example@axis" />
+      </div>
+      <div class="form-group">
+        <label for="phonePePhone">PhonePe Registered Phonepay Number</label>
+        <input type="tel" id="phonePePhone" placeholder="Enter phonepe number" />
+      </div>
+    </div>
+    
+    <!-- Google Pay UPI ID Field -->
+    <!-- <div id="googlePayUpiDetails" class="upi-details" style="display: none;">
+      <div class="form-group">
+        <label for="googlePayUpi">Enter your Google Pay UPI ID</label>
+        <input type="text" id="googlePayUpi" placeholder="example@okhdfcbank" />
+      </div>
+    </div> -->
+    <div id="googlePayUpiDetails" class="upi-details" style="display: none;">
+      <div class="form-group">
+        <label for="googlePayUpi">Enter your Google Pay UPI ID</label>
+        <input type="text" id="googlePayUpi" placeholder="example@okhdfcbank" />
+      </div>
+      <div class="form-group">
+        <label for="googlePayPhone">Google Pay Registered googlepay Number</label>
+        <input type="tel" id="googlePayPhone" placeholder="Enter googlepay number" />
+      </div>
+    </div>
+    
+    <!-- <div id="paytmWalletUpiDetails" class="upi-details" style="display: none;">
+      <div class="form-group">
+        <label for="paytmWalletUpi">Enter your Paytm Wallet UPI ID</label>
+        <input type="text" id="paytmWalletUpi" placeholder="example@paytm" />
+      </div>
+      <div class="form-group">
+        <label for="paytmPhone">Paytm Registered Phone Number</label>
+        <input type="tel" id="paytmPhone" placeholder="Enter phone number" />
+      </div>
+    </div>
+     -->
+    <!-- <div id="paytmWalletUpiDetails" class="upi-details" style="display: none;">
+      <div class="form-group">
+        <label for="paytmWalletUpi">Enter your Paytm Wallet UPI ID</label>
+        <input type="text" id="paytmWalletUpi" placeholder="example@paytm" />
+      </div>
+    </div>
+     -->
+
+     <div id="paytmWalletUpiDetails" class="upi-details" style="display: none;">
+      <div class="form-group">
+        <label for="paytmWalletUpi">Enter your Paytm Wallet UPI ID</label>
+        <input type="text" id="paytmWalletUpi" placeholder="example@paytm" />
+      </div>
+      <div class="form-group">
+        <label for="paytmPhone">Paytm Registered Phonepay Number</label>
+        <input type="tel" id="paytmPhone" placeholder="Enter phonepay number" />
+      </div>
+    </div>
+
+    <div id="cardDetails" class="card-details" style="display: none;">
+      <div class="form-group">
+        <label>Card Number</label>
+        <input type="text" id="cardNumber" placeholder="XXXX-XXXX-XXXX-XXXX" />
+      </div>
+      <div class="form-group">
+        <label>Expiry Date</label>
+        <input type="month" id="expiryDate" />
+      </div>
+
+      <!-- aniketraykar -->
+         <!-- PhonePe UPI ID Field -->
+ 
+
+
+      <div class="form-group">
+        <label>CVV</label>
+        <input type="password" id="cvv" placeholder="CVV" />
+      </div>
+    </div>
+
+    <button onclick="submitPayment()">Submit Payment</button>
+  </div>
+  <div id="upiDetails" class="upi-details" style="display: none;">
+    <div class="form-group">
+      <label>UPI ID</label>
+      <input type="text" id="upiId" placeholder="yourname@upi" />
+    </div> 
+  </div>
+  <a href="payment.html">payment</a>
+
+  <script src="payment.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="contactus.css"/>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Contact </h2>
+    <form id="enquiryForm">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="tel" id="mobile" placeholder="Mobile Number" maxlength="10" required />
+      <input type="text" id="city" placeholder="City" required />
+      
+      <select id="enquiryType" required>
+        <option value="">-- Select Enquiry Type --</option>
+        <option value="PG Booking">PG Booking</option>
+        <option value="Visit Request">Visit Request</option>
+        <option value="Rent Details">Rent Details</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <textarea id="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+      <p id="formStatus"></p>
+    </form>
+  </div>
+  <p><a href="/si.html" id="forgotPassword">signup</a></p>
+
+  <script src="contactus.js"></script>
+</body>
+</html>

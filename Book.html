@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Now | PG Rental</title>
+  <link rel="stylesheet" href="Book.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h2>Book Your PG Now</h2>
+    <form id="bookingForm" onsubmit="handleBooking(event)">
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" name="fullName" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required/>
+
+
+      <lable for="city">City</lable>
+      <input type="text" id="City" name="City" required/>
+
+      <label for="roomType">Room Type</label>
+      <select id="roomType" name="roomType" required>
+        <option value="" disabled selected>Select a room</option>
+        <option value="Single">Single</option>
+        <option value="Double">Double</option>
+        <option value="Shared">Shared</option>
+      </select>
+
+      <button type="submit">Submit</button>
+      <a href="listing.html">listing</a>
+    </form>
+
+
+  
+    <!-- <a href="payment.html">sign in</a> -->
+  </div>
+  
+  <!-- <a href="payment.html">contact</a> -->
+  <script src="Book.js"></script>
+</body>
+</html>
